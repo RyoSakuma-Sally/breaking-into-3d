@@ -3,7 +3,9 @@
 Evaluation data and code for the paper
 
 > **Breaking into 3D: Upside-Down Augmentation Cuts Monocular Lifting Error on Breakdance Inversions by About 30 Percent**
+>
 > Ryo Sakuma and Shinnosuke Ishikawa (Graduate School of Artificial Intelligence and Science, Rikkyo University, Tokyo, Japan)
+>
 > Accepted to VISAPP 2027 (short paper).
 
 ## Data
