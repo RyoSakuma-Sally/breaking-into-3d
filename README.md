@@ -6,7 +6,7 @@ Evaluation data and code for the paper
 >
 > Ryo Sakuma and Shinnosuke Ishikawa (Graduate School of Artificial Intelligence and Science, Rikkyo University, Tokyo, Japan)
 >
-> Accepted to VISAPP 2027 (short paper).
+> Accepted to VISAPP 2027 (short paper). [arXiv:2612.45724](https://arxiv.org/abs/2612.45724)
 
 ## Data
 
@@ -58,7 +58,8 @@ Both dancers gave informed consent. The use of the data was reviewed and approve
   author    = {Sakuma, Ryo and Ishikawa, Shinnosuke},
   booktitle = {Proceedings of the 22nd International Conference on Computer Vision Theory and Applications (VISAPP 2027)},
   publisher = {SCITEPRESS},
-  year      = {2027}
+  year      = {2027},
+  note      = {arXiv:2612.45724}
 }
 ```
 
